@@ -1,35 +1,39 @@
-# Slovenský meninový kalendár
+# Slovensky kalendar menin
 
-Tento repozitár obsahuje `.ics` súbor s meninami na Slovensku pre celý rok 2025. Môžete si ho jednoducho pridať do:
+Jednoduchy ICS kalendar so slovenskymi meninami pre roky 2025, 2026 a 2027. Pridat ho mozno do Apple Kalendara, Google Kalendara alebo lubovolnej aplikacie, ktora podporuje format iCalendar.
 
-- iPhone / iPad (cez Kalendár)
-- macOS Kalendár
-- Google Kalendár
-- alebo si nastaviť pripomienky manuálne priamo zo stránky
+Obsahuje tiez jednoduchy webovy prehladac, kde mozno prehliadat meniny podla mesiaca alebo hladat podla mena, a stiahnut si .ics pripomienku na konkretny den.
 
-## Odkazy
+## Pouzitie
 
-- Web verzia: [https://peterfromslovakia.github.io/meniny-kalendar](https://peterfromslovakia.github.io/meniny-kalendar)
-- Prehliadač mien: [prehliadac.html](https://peterfromslovakia.github.io/meniny-kalendar/prehliadac.html)
-- ICS súbor: [`meniny.ics`](https://peterfromslovakia.github.io/meniny-kalendar/meniny.ics)
+**Apple Kalendar / iPhone:**
 
-## Ukážky kalendára
+1. Otvorte Kalendar
+2. Subor > Novy odber kalendara
+3. Vlozit adresu: `https://peterfromslovakia.github.io/meniny-kalendar/meniny.ics`
 
-### iPhone (iOS Kalendár)
+Alebo pouzite priamy [webcal odkaz](webcal://peterfromslovakia.github.io/meniny-kalendar/meniny.ics).
 
-<img src="iOS-iPhone-kalendar.PNG" alt="iOS kalendár" width="400"/>
+**Google Kalendar:**
 
-### macOS Kalendár
+1. Otvorte [Google Kalendar](https://calendar.google.com)
+2. Vlavo vedla "Ine kalendare" kliknite na +
+3. Z adresy URL > vlozit: `https://peterfromslovakia.github.io/meniny-kalendar/meniny.ics`
 
-<img src="MacOS-kalendar.png" alt="macOS kalendár" width="600"/>
+## Obsah
 
-## Ako pridať kalendár do iPhone alebo Macu
+- `meniny.ics` - 1 095 eventov (365 menin x 3 roky: 2025, 2026, 2027)
+- `prehliadac.html` - webovy prehladac s vyberom roka, hladanim a stahovatelnou .ics pripomienkou
+- `index.html` - hlavna stranka s navodom na pridanie kalendara
 
-1. Otvorte `.ics` súbor v Safari
-2. Vyberte možnosť „Pridať do Kalendára“
-3. Priradíte ho do existujúceho alebo nového kalendára (napr. Slovenské meniny)
-4. Hotovo – meniny sa zobrazia vo vašom kalendári
+## Zdroj dat
 
----
+Uradny slovensky meninovy kalendar. Mena su bez diakritiky kvoli sirsej kompatibilite s rozlicnymi kalendarovymi aplikaciami.
 
-Vytvoril: **Peter Obala**
+## Autor
+
+Peter Obala - [github.com/peterfromslovakia](https://github.com/peterfromslovakia)
+
+## Licencia
+
+MIT
